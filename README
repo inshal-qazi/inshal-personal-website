@@ -1,0 +1,36 @@
+Data Analyst Portfolio Website
+
+A simple one-page static site. No build step, no dependencies.
+
+Files
+index.html - all content
+style.css - all styling
+images/ - create this folder and add dashboard.png (your dashboard screenshot)
+1. Personalise it (VS Code: Ctrl+Shift+H to find and replace across the file)
+Find	Replace with
+YOUR NAME	your name
+you@example.com	your professional email
+linkedin.com/in/your-profile	your LinkedIn URL
+github.com/your-username	your GitHub URL
+upwork.com/freelancers/your-profile	your Upwork URL
+href="#" in the Portfolio section	live dashboard link and GitHub repo link
+
+Then in the Portfolio section, replace the placeholder div with the <img> line shown in the comment.
+
+2. Preview locally
+
+Install the "Live Server" extension in VS Code, right-click index.html, then "Open with Live Server".
+
+3. Deploy free on Vercel
+Create a GitHub repo and push this folder:
+git init
+git add .
+git commit -m "Initial website"
+git branch -M main
+git remote add origin https://github.com/YOUR-USERNAME/portfolio-site.git
+git push -u origin main
+Go to vercel.com, sign in with GitHub, click Add New > Project, and import the repo.
+Leave the framework as Other, with no build command and no output directory. Click Deploy.
+You get a free your-project.vercel.app link. Put it in your LinkedIn, Upwork and outreach messages.
+
+Every git push after that redeploys automatically.
