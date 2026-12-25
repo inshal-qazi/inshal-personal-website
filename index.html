@@ -1,34 +1,113 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>MetricRise | Data Analyst for Small Businesses</title>
-  <meta name="description" content="Data analyst helping small businesses understand sales, profitability and performance through data analysis and interactive dashboards." />
+  <title>MetricRise | Business Data Analytics &amp; Dashboard Services</title>
+  <meta name="description" content="MetricRise helps e-commerce and small businesses improve profitability, understand sales performance and make smarter decisions through professional dashboards and business data analytics." />
+  <link rel="canonical" href="https://metricrise.vercel.app/" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="MetricRise" />
+  <meta property="og:url" content="https://metricrise.vercel.app/" />
+  <meta property="og:title" content="MetricRise | Business Data Analytics &amp; Dashboard Services" />
+  <meta property="og:description" content="MetricRise helps e-commerce and small businesses improve profitability, understand sales performance and make smarter decisions through professional dashboards and business data analytics." />
+  <meta property="og:image" content="https://metricrise.vercel.app/befa6831-cacb-40d1-9ce5-d4305c065557.png" />
+  <meta property="og:image:alt" content="MetricRise SuperStore Analytics interactive dashboard preview" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="MetricRise | Business Data Analytics &amp; Dashboard Services" />
+  <meta name="twitter:description" content="MetricRise helps e-commerce and small businesses improve profitability, understand sales performance and make smarter decisions through professional dashboards and business data analytics." />
+  <meta name="twitter:image" content="https://metricrise.vercel.app/befa6831-cacb-40d1-9ce5-d4305c065557.png" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "MetricRise",
+    "description": "MetricRise helps e-commerce and small businesses improve profitability, understand sales performance and make smarter decisions through professional dashboards and business data analytics.",
+    "url": "https://metricrise.vercel.app/",
+    "email": "muhammadinshaloffical@gmail.com",
+    "founder": {
+      "@type": "Person",
+      "name": "Muhammad Inshal",
+      "sameAs": [
+        "https://www.linkedin.com/in/muhammad-inshal-29b1a6439/",
+        "https://github.com/inshal-qazi"
+      ]
+    },
+    "sameAs": [
+      "https://www.linkedin.com/in/muhammad-inshal-29b1a6439/",
+      "https://github.com/inshal-qazi"
+    ],
+    "serviceType": [
+      "Interactive Dashboard Creation",
+      "Business Data Analysis",
+      "Comprehensive Business Performance Analysis",
+      "Monthly Analytics Partner"
+    ]
+  }
+  </script>
 </head>
 <body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
   <header class="nav">
     <div class="container nav-inner">
-      <a href="#home" class="logo">MetricRise<span>.</span></a>
-      <nav class="nav-links">
-        <a href="#services">Services</a>
-        <a href="#portfolio">Portfolio</a>
-        <a href="#about">About</a>
-        <a href="#contact" class="btn btn-small">Contact</a>
-      </nav>
+      <a href="#home" class="logo" aria-label="MetricRise home">
+        <svg class="logo-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="14" fill="#0B1F3A"/>
+          <rect x="14" y="34" width="8" height="16" rx="2" fill="#0EA5A4"/>
+          <rect x="28" y="24" width="8" height="26" rx="2" fill="#2DD4BF"/>
+          <rect x="42" y="14" width="8" height="36" rx="2" fill="#0EA5A4"/>
+          <path d="M16 27L30 17L38 21L48 11" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M42 11H48V17" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="logo-wordmark">MetricRise<span class="logo-dot">.</span></span>
+      </a>
+
+      <button
+        type="button"
+        id="nav-toggle"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+        aria-label="Open navigation menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <line x1="3" y1="12" x2="21" y2="12"/>
+          <line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+      </button>
+
+      <div id="nav-menu" class="nav-menu">
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="#home">Home</a>
+          <a href="#services">Services</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#portfolio">Portfolio</a>
+          <a href="#how-it-works">How It Works</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <a href="#contact" class="btn btn-primary btn-small nav-cta">Book a Free Consultation</a>
+      </div>
     </div>
   </header>
 
-  <main>
+  <main id="main-content">
 
+    <!-- ================= HERO ================= -->
     <section id="home" class="hero">
-      <!-- Decorative flowing background waves matching the site's accent colors -->
       <div class="hero-waves" aria-hidden="true">
         <svg class="wave-left" viewBox="0 0 900 620" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
           <path d="M-20 420C90 310 180 180 340 125C490 74 590 12 730 -20L-20 -20Z" fill="url(#tealWaveSoft)" opacity="0.28"/>
@@ -69,17 +148,14 @@
       </div>
 
       <div class="container hero-grid">
-        <!-- Left side corner: angled laptop mockup + floating SQL/data icons -->
         <div class="hero-visual" aria-hidden="true">
-          <!-- Soft teal accent burst lines -->
           <svg class="burst-lines" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
             <line x1="20" y1="42" x2="8" y2="28" stroke="#0EA5A4" stroke-width="5" stroke-linecap="round"/>
             <line x1="36" y1="30" x2="34" y2="10" stroke="#087F80" stroke-width="5" stroke-linecap="round"/>
             <line x1="50" y1="36" x2="58" y2="18" stroke="#0EA5A4" stroke-width="5" stroke-linecap="round"/>
           </svg>
 
-          <!-- Floating SQL / Analytics icon tiles near the laptop -->
-          <div class="float-icon float-chart" title="Sales &amp; Revenue Charts">
+          <div class="float-icon float-chart">
             <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
               <rect x="6" y="20" width="5" height="10" rx="1.5" fill="#0EA5A4"/>
               <rect x="15" y="14" width="5" height="16" rx="1.5" fill="#087F80"/>
@@ -89,7 +165,7 @@
             </svg>
           </div>
 
-          <div class="float-icon float-sql" title="SQL Databases">
+          <div class="float-icon float-sql">
             <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
               <ellipse cx="18" cy="10" rx="10" ry="4" fill="#0EA5A4"/>
               <path d="M8 10V16.5C8 18.7 12.5 20.5 18 20.5C23.5 20.5 28 18.7 28 16.5V10" fill="#087F80"/>
@@ -101,7 +177,7 @@
             <span class="float-label">SQL</span>
           </div>
 
-          <div class="float-icon float-bulb" title="Business Insights">
+          <div class="float-icon float-bulb">
             <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
               <path d="M18 6V9M9 9.5L11.2 11.7M27 9.5L24.8 11.7M6 18H9M27 18H30" stroke="#0EA5A4" stroke-width="2" stroke-linecap="round"/>
               <path d="M18 11C13.6 11 10.5 14.3 10.5 18.2C10.5 21 12 23.1 13.8 24.6C14.5 25.2 15 26.1 15 27H21C21 26.1 21.5 25.2 22.2 24.6C24 23.1 25.5 21 25.5 18.2C25.5 14.3 22.4 11 18 11Z" fill="#0EA5A4"/>
@@ -110,7 +186,7 @@
             </svg>
           </div>
 
-          <div class="float-icon float-python" title="Python &amp; Pandas">
+          <div class="float-icon float-python">
             <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
               <path d="M17.8 6C13.2 6 13.5 8 13.5 8V10.6H18.1V11.6H11.5C11.5 11.6 8 11.2 8 16.1C8 21 11.1 20.8 11.1 20.8H13V18.4C13 18.4 12.9 15.3 16 15.3H20.3C20.3 15.3 23 15.3 23 12.6V8.6C23 8.6 23.4 6 17.8 6Z" fill="#0B1F3A"/>
               <circle cx="15.4" cy="8.5" r="1.1" fill="#fff"/>
@@ -120,7 +196,7 @@
             <span class="float-label">PY</span>
           </div>
 
-          <div class="float-icon float-excel" title="Excel &amp; Power BI">
+          <div class="float-icon float-excel">
             <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
               <rect x="6" y="7" width="24" height="22" rx="3" fill="#fff" stroke="#087F80" stroke-width="2"/>
               <rect x="6" y="7" width="24" height="6" rx="2" fill="#087F80"/>
@@ -129,10 +205,9 @@
               <line x1="6" y1="18.5" x2="30" y2="18.5" stroke="#0EA5A4" stroke-width="1.5"/>
               <line x1="6" y1="24" x2="30" y2="24" stroke="#0EA5A4" stroke-width="1.5"/>
             </svg>
-            <span class="float-label">XLS</span>
+            <span class="float-label">BI</span>
           </div>
 
-          <!-- 3D Angled Laptop -->
           <div class="laptop-stage">
             <div class="laptop">
               <div class="laptop-lid">
@@ -143,7 +218,7 @@
                     <span class="dot yellow"></span>
                     <span class="dot green"></span>
                   </div>
-                  <div class="dash-title">SuperStore Analytics Dashboard</div>
+                  <div class="dash-title">SuperStore Portfolio Dashboard</div>
 
                   <div class="dash-kpis">
                     <div class="kpi-card">
@@ -170,7 +245,7 @@
                     <div class="kpi-card">
                       <div class="kpi-top">
                         <strong>5,009</strong>
-                        <span class="kpi-icon navy">🛒</span>
+                        <span class="kpi-icon navy">●</span>
                       </div>
                       <small>Orders</small>
                     </div>
@@ -190,10 +265,10 @@
                         <circle cx="60" cy="26" r="2.2" fill="#2563EB"/>
                         <circle cx="76" cy="29" r="2.2" fill="#2563EB"/>
                         <circle cx="94" cy="14" r="2.4" fill="#0EA5A4"/>
-                        <text x="8" y="57" font-size="6" fill="#6B7A8C">2014</text>
-                        <text x="34" y="57" font-size="6" fill="#6B7A8C">2015</text>
-                        <text x="60" y="57" font-size="6" fill="#6B7A8C">2016</text>
-                        <text x="86" y="57" font-size="6" fill="#6B7A8C">2017</text>
+                        <text x="8" y="57" font-size="6" fill="#4A5B6E">2014</text>
+                        <text x="34" y="57" font-size="6" fill="#4A5B6E">2015</text>
+                        <text x="60" y="57" font-size="6" fill="#4A5B6E">2016</text>
+                        <text x="86" y="57" font-size="6" fill="#4A5B6E">2017</text>
                       </svg>
                     </div>
 
@@ -204,11 +279,11 @@
                         <circle cx="26" cy="31" r="16" stroke="#2563EB" stroke-width="7" stroke-dasharray="34 68" stroke-dashoffset="-36" transform="rotate(-90 26 31)"/>
                         <circle cx="26" cy="31" r="16" stroke="#F59E0B" stroke-width="7" stroke-dasharray="31 70" stroke-dashoffset="-70" transform="rotate(-90 26 31)"/>
                         <circle cx="52" cy="21" r="2" fill="#2563EB"/>
-                        <text x="57" y="23" font-size="5.5" fill="#536579">Tech</text>
+                        <text x="57" y="23" font-size="5.5" fill="#4A5B6E">Tech</text>
                         <circle cx="52" cy="31" r="2" fill="#0EA5A4"/>
-                        <text x="57" y="33" font-size="5.5" fill="#536579">Furn.</text>
+                        <text x="57" y="33" font-size="5.5" fill="#4A5B6E">Furn.</text>
                         <circle cx="52" cy="41" r="2" fill="#F59E0B"/>
-                        <text x="57" y="43" font-size="5.5" fill="#536579">Office</text>
+                        <text x="57" y="43" font-size="5.5" fill="#4A5B6E">Office</text>
                       </svg>
                     </div>
 
@@ -235,234 +310,1052 @@
           </div>
         </div>
 
-        <!-- Right side: original hero content, buttons & colors untouched -->
         <div class="hero-content">
-          <p class="eyebrow">Data Analyst · Helping Small Businesses Make Better Decisions with Data</p>
-          <h1>Turn Your Business Data Into <span class="accent">Better Decisions.</span></h1>
+          <p class="eyebrow">MetricRise · Transform Data. Drive Decisions.</p>
+          <h1>Turn Your Business Data Into <span class="accent">Smarter Decisions.</span></h1>
           <p class="lead">
-            I help small businesses understand their sales, identify profitability problems,
-            monitor business performance and make better decisions using data.
+            MetricRise helps e-commerce and small businesses uncover hidden opportunities,
+            identify performance risks and improve profitability through actionable data analysis,
+            interactive dashboards and business intelligence.
           </p>
           <div class="actions">
-            <a href="#portfolio" class="btn btn-primary">View My Work</a>
-            <a href="#contact" class="btn btn-ghost">Discuss Your Project</a>
+            <a href="#contact" class="btn btn-primary">Book a Free Consultation</a>
+            <a href="#services" class="btn btn-ghost">Explore Our Services</a>
           </div>
-          <ul class="hero-points">
-            <li>Excel &amp; Power BI dashboards</li>
-            <li>Clear, plain-English insights</li>
-            <li>Built around your business questions</li>
-          </ul>
+          <p class="hero-trust">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              <path d="m9 12 2 2 4-4"/>
+            </svg>
+            Actionable Insights. Transparent Pricing. Business-Focused Analytics.
+          </p>
         </div>
       </div>
     </section>
 
-    <section id="services" class="section">
+    <!-- ================= BUSINESS PROBLEMS ================= -->
+    <section id="problems" class="section section-alt">
       <div class="container">
-        <p class="section-num">02 · Services</p>
-        <h2>Business Analytics Services</h2>
-        <p class="section-sub">
-          Practical analysis that shows you where money is made,
-          where it is lost, and what to do next.
-        </p>
+        <div class="section-header">
+          <p class="section-num">01 · The Challenge</p>
+          <h2>Your Data Should Do More Than Fill Spreadsheets.</h2>
+          <p class="section-sub">
+            Many businesses collect valuable data but struggle to turn it into meaningful decisions.
+            MetricRise bridges the gap between raw numbers and business growth.
+          </p>
+        </div>
 
         <div class="grid grid-3">
           <article class="card">
-            <div class="icon">📈</div>
-            <h3>Sales &amp; Revenue Analysis</h3>
-            <p>See which months, regions, customers and channels drive your revenue, and where growth is stalling.</p>
+            <div class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+              </svg>
+            </div>
+            <h3>Hidden Profit Losses</h3>
+            <p>Identify products, discounts and expenses that may be reducing profitability.</p>
           </article>
 
           <article class="card">
-            <div class="icon">🏷️</div>
-            <h3>Product &amp; Category Profitability</h3>
-            <p>Find out which products actually make money after discounts and costs, and which ones quietly lose it.</p>
+            <div class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/>
+              </svg>
+            </div>
+            <h3>Unclear Sales Performance</h3>
+            <p>Understand which products, categories and channels contribute most to revenue.</p>
           </article>
 
           <article class="card">
-            <div class="icon">📊</div>
-            <h3>Excel &amp; Power BI Dashboards</h3>
-            <p>Interactive dashboards you can filter and explore yourself, so you stop waiting for monthly reports.</p>
+            <div class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/>
+                <path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/>
+              </svg>
+            </div>
+            <h3>Inventory Inefficiency</h3>
+            <p>Identify slow-moving products and opportunities to improve stock decisions.</p>
           </article>
 
           <article class="card">
-            <div class="icon">🧹</div>
-            <h3>Data Cleaning &amp; Reporting</h3>
-            <p>Messy exports turned into clean, reliable data and repeatable reports you can trust.</p>
+            <div class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/>
+              </svg>
+            </div>
+            <h3>Missed Growth Opportunities</h3>
+            <p>Discover patterns that could support better business decisions.</p>
           </article>
 
           <article class="card">
-            <div class="icon">🎯</div>
-            <h3>Business Performance Analysis</h3>
-            <p>KPIs, trends and comparisons that show how the business is really performing against its goals.</p>
+            <div class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/>
+                <rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/>
+              </svg>
+            </div>
+            <h3>Poor Data Visibility</h3>
+            <p>Replace scattered spreadsheets with clear and interactive reporting.</p>
           </article>
 
           <article class="card">
-            <div class="icon">🔍</div>
-            <h3>Unusual Expenses &amp; Cost Analysis</h3>
-            <p>Spot unexpected costs, duplicate payments and spending patterns that deserve a closer look.</p>
+            <div class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/>
+                <line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/>
+              </svg>
+            </div>
+            <h3>Reactive Decision-Making</h3>
+            <p>Identify performance changes early instead of waiting for problems to become costly.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="portfolio" class="section section-alt">
+    <!-- ================= CORE SERVICES ================= -->
+    <section id="services" class="section">
       <div class="container">
-        <p class="section-num">03 · Portfolio</p>
-        <h2>Selected Work</h2>
+        <div class="section-header">
+          <p class="section-num">02 · Services</p>
+          <h2>Business Analytics Capabilities</h2>
+          <p class="section-sub">
+            MetricRise goes beyond dashboards. We turn your existing sales, product and operational
+            data into practical intelligence that protects margins and supports smarter growth.
+          </p>
+        </div>
 
-        <article class="project">
+        <div class="grid grid-3">
+          <article class="card">
+            <div class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/>
+              </svg>
+            </div>
+            <h3>Sales &amp; Revenue Analysis</h3>
+            <p>See which months, regions, customers and channels drive revenue, and uncover where growth is slowing.</p>
+          </article>
 
-          <div class="project-img">
-            <img
-              src="befa6831-cacb-40d1-9ce5-d4305c065557.png"
-              alt="SuperStore Analytics Dashboard screenshot"
-            />
-          </div>
+          <article class="card">
+            <div class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.59 13.41 13.42 20.58a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/>
+                <line x1="7" y1="7" x2="7.01" y2="7"/>
+              </svg>
+            </div>
+            <h3>Product &amp; Category Profitability</h3>
+            <p>Pinpoint which products earn healthy margins after discounts and costs, and which quietly lose money.</p>
+          </article>
 
-          <div class="project-body">
-            <span class="tag tag-label">Portfolio Project · Not Paid Client Work</span>
+          <article class="card">
+            <div class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/>
+              </svg>
+            </div>
+            <h3>Interactive BI Dashboards</h3>
+            <p>Filterable, decision-ready dashboards built in Power BI, Looker Studio, Excel or Tableau so you never wait on manual reports.</p>
+          </article>
 
-            <h3>SuperStore Analytics Dashboard</h3>
+          <article class="card">
+            <div class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
+              </svg>
+            </div>
+            <h3>Data Cleaning &amp; Preparation</h3>
+            <p>Turn messy CSVs, Shopify exports and scattered spreadsheets into structured, reliable datasets you can trust.</p>
+          </article>
 
-            <p>
-              An interactive dashboard built on the SuperStore retail dataset
-              to demonstrate how I turn raw transactions into useful business insights.
+          <article class="card">
+            <div class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/>
+              </svg>
+            </div>
+            <h3>Business Performance Analysis</h3>
+            <p>Track KPIs, trend shifts and benchmark comparisons that reveal how your business is truly performing.</p>
+          </article>
+
+          <article class="card">
+            <div class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/>
+                <line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/>
+              </svg>
+            </div>
+            <h3>Discount, Margin &amp; Cost Review</h3>
+            <p>Spot discounting leaks, unusual expenses and margin-draining patterns before they erode quarterly profit.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PRICING & PACKAGES ================= -->
+    <section id="pricing" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-num">03 · Services &amp; Pricing</p>
+          <h2>Analytics Solutions Built Around Your Business.</h2>
+          <p class="section-sub">
+            Whether you need a simple dashboard or a comprehensive business performance analysis,
+            choose a solution that matches your goals.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Package 01: Starter -->
+          <article class="pricing-card">
+            <div class="pricing-badge-row">
+              <span class="package-tier">Starter</span>
+            </div>
+            <h3>Package 01: Interactive Dashboard Creation</h3>
+            <p class="pricing-price">$100–$150 <small>USD</small></p>
+            <p class="pricing-desc">
+              Turn your raw business data into a clear, interactive dashboard that makes tracking performance simple.
             </p>
+            <div class="pricing-best-for">
+              <strong>Best for</strong>
+              Businesses that need better visibility into their sales, revenue and key performance indicators.
+            </div>
 
-            <h4>Business Questions Answered</h4>
-            <ul class="check">
-              <li>Which categories and products are most and least profitable?</li>
-              <li>How do sales and profit change over time and by region?</li>
-              <li>Where do discounts hurt profit margins?</li>
-              <li>Which customer segments bring in the most value?</li>
+            <p class="pricing-subhead">Included Deliverables</p>
+            <ul class="check-list">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>One interactive dashboard page.</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Up to 8 relevant business KPIs.</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Basic data cleaning and preparation.</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Interactive charts and filters.</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Sales and performance visualization.</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>One prepared data source.</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Dashboard handover.</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>One revision.</li>
             </ul>
 
-            <h4>Technologies</h4>
-            <div class="tags">
-              <span class="tag">Python</span>
-              <span class="tag">Pandas</span>
-              <span class="tag">SQL</span>
-              <span class="tag">DuckDB</span>
-              <span class="tag">Streamlit</span>
+            <p class="pricing-subhead">Supported Technologies</p>
+            <div class="tech-pills">
+              <span class="tech-pill">Microsoft Power BI</span>
+              <span class="tech-pill">Google Looker Studio</span>
+              <span class="tech-pill">Microsoft Excel</span>
+              <span class="tech-pill">Tableau / agreed tool</span>
             </div>
 
-            <div class="actions">
-              <a
-                href="https://superstoreanalytics-dashboard.streamlit.app/"
-                class="btn btn-primary"
-                target="_blank"
-                rel="noopener noreferrer">
-                View Live Dashboard
-              </a>
+            <div class="pricing-footer">
+              <div class="delivery-meta">
+                <span>Estimated delivery</span>
+                <strong>3–5 business days</strong>
+              </div>
+              <a href="#contact" class="btn btn-navy btn-full" data-select-service="Interactive Dashboard Creation">Get My Dashboard</a>
+            </div>
+          </article>
 
-              <a
-                href="https://github.com/inshal-qazi"
-                class="btn btn-ghost"
-                target="_blank"
-                rel="noopener noreferrer">
-                View on GitHub
-              </a>
+          <!-- Package 02: Professional (Recommended) -->
+          <article class="pricing-card is-featured">
+            <div class="pricing-badge-row">
+              <span class="package-tier">Professional</span>
+              <span class="recommended-pill">Recommended</span>
+            </div>
+            <h3>Package 02: Business Data Analysis</h3>
+            <p class="pricing-price">$150–$250 <small>USD</small></p>
+            <p class="pricing-desc">
+              Go beyond visualization and understand what is happening in your business, why it matters and what actions you can take.
+            </p>
+            <div class="pricing-best-for">
+              <strong>Best for</strong>
+              Businesses that want to identify performance problems, understand sales trends and make better data-driven decisions.
+            </div>
+
+            <p class="pricing-subhead">Included Deliverables</p>
+            <ul class="check-list">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Data cleaning and preparation.</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Exploratory Data Analysis (EDA).</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Interactive business dashboard.</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Sales and revenue trend analysis.</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Product and category performance analysis.</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Identification of potential performance gaps.</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Three key business insights.</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Three actionable business recommendations.</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Detailed PDF analysis report.</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>30-minute results consultation.</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Two revisions.</li>
+            </ul>
+
+            <div class="pricing-footer">
+              <div class="delivery-meta">
+                <span>Estimated delivery</span>
+                <strong>5–7 business days</strong>
+              </div>
+              <a href="#contact" class="btn btn-primary btn-full" data-select-service="Business Data Analysis">Analyze My Business</a>
+            </div>
+          </article>
+
+          <!-- Package 03: Premium -->
+          <article class="pricing-card">
+            <div class="pricing-badge-row">
+              <span class="package-tier">Premium</span>
+            </div>
+            <h3>Package 03: Comprehensive Business Performance Analysis</h3>
+            <p class="pricing-price">Starting at $500 <small>USD</small></p>
+            <p class="pricing-desc">
+              A comprehensive business analytics solution designed to uncover growth opportunities, protect profitability and support strategic business decisions.
+            </p>
+            <div class="pricing-best-for">
+              <strong>Best for</strong>
+              Businesses looking for a deeper understanding of their performance, customers, profitability and future growth opportunities.
+            </div>
+
+            <p class="pricing-subhead">Included Deliverables</p>
+            <ul class="check-list">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Comprehensive Exploratory Data Analysis.</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Advanced data cleaning and preparation.</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Advanced interactive dashboard.</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Revenue and profitability analysis.</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Product and category performance analysis.</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Customer segmentation where customer data is available.</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Sales channel performance analysis.</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Inventory and demand analysis where applicable.</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Discount and margin analysis.</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Trend identification and risk assessment.</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Forecasting where sufficient historical data exists.</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Five to ten strategic business insights.</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Prioritized business recommendations.</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Comprehensive executive PDF report.</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Business action plan.</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>60-minute strategy consultation.</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Three revisions.</li>
+            </ul>
+
+            <div class="pricing-footer">
+              <div class="delivery-meta">
+                <span>Estimated delivery</span>
+                <strong>10–14 business days</strong>
+              </div>
+              <a href="#contact" class="btn btn-navy btn-full" data-select-service="Comprehensive Business Performance Analysis">Discuss My Business</a>
+            </div>
+          </article>
+        </div>
+
+        <p class="pricing-note">
+          All prices are in USD. Final pricing depends on data volume, complexity, number of data sources,
+          technology requirements and project scope. Delivery estimates begin after receiving the required data
+          and confirming the project scope. Third-party software and licensing costs are not included.
+        </p>
+
+        <!-- Comparison Table -->
+        <div class="comparison-wrap">
+          <div class="comparison-head">
+            <h3>Compare Service Packages</h3>
+            <span class="scroll-hint">Scroll horizontally on smaller screens to compare all features</span>
+          </div>
+          <div class="table-scroll" role="region" aria-label="Service package comparison" tabindex="0">
+            <table class="comparison-table">
+              <thead>
+                <tr>
+                  <th scope="col">Feature</th>
+                  <th scope="col">Starter</th>
+                  <th scope="col" class="col-featured">Professional</th>
+                  <th scope="col">Premium</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Price</td>
+                  <td>$100–$150</td>
+                  <td class="col-featured">$150–$250</td>
+                  <td>From $500</td>
+                </tr>
+                <tr>
+                  <td>Interactive dashboard</td>
+                  <td class="val-yes">Yes</td>
+                  <td class="col-featured val-yes">Yes</td>
+                  <td class="val-yes">Yes</td>
+                </tr>
+                <tr>
+                  <td>Data cleaning</td>
+                  <td>Basic</td>
+                  <td class="col-featured">Standard</td>
+                  <td>Advanced</td>
+                </tr>
+                <tr>
+                  <td>Exploratory analysis</td>
+                  <td class="val-no">No</td>
+                  <td class="col-featured val-yes">Yes</td>
+                  <td class="val-yes">Comprehensive</td>
+                </tr>
+                <tr>
+                  <td>Business insights</td>
+                  <td class="val-no">No</td>
+                  <td class="col-featured">3 key insights</td>
+                  <td>5–10 strategic insights</td>
+                </tr>
+                <tr>
+                  <td>Actionable recommendations</td>
+                  <td class="val-no">No</td>
+                  <td class="col-featured val-yes">Yes</td>
+                  <td>Prioritized action plan</td>
+                </tr>
+                <tr>
+                  <td>Profitability analysis</td>
+                  <td class="val-no">No</td>
+                  <td class="col-featured">Basic, if applicable</td>
+                  <td>Detailed, if applicable</td>
+                </tr>
+                <tr>
+                  <td>Customer segmentation</td>
+                  <td class="val-no">No</td>
+                  <td class="col-featured val-no">No</td>
+                  <td>Where applicable</td>
+                </tr>
+                <tr>
+                  <td>Forecasting</td>
+                  <td class="val-no">No</td>
+                  <td class="col-featured val-no">No</td>
+                  <td>Where feasible</td>
+                </tr>
+                <tr>
+                  <td>PDF report</td>
+                  <td class="val-no">No</td>
+                  <td class="col-featured val-yes">Yes</td>
+                  <td>Executive report</td>
+                </tr>
+                <tr>
+                  <td>Consultation</td>
+                  <td class="val-no">No</td>
+                  <td class="col-featured">30 minutes</td>
+                  <td>60 minutes</td>
+                </tr>
+                <tr>
+                  <td>Revisions</td>
+                  <td>1</td>
+                  <td class="col-featured">2</td>
+                  <td>3</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MONTHLY ANALYTICS PARTNER ================= -->
+    <section id="monthly-partner" class="section section-dark">
+      <div class="container">
+        <div class="retainer-card">
+          <div>
+            <p class="section-num">Ongoing Retainer · Monthly Analytics Partner</p>
+            <h2>Your Ongoing Analytics Partner.</h2>
+            <p class="retainer-price">Starting at $250/month</p>
+            <p class="section-sub">
+              Make smarter decisions every month with ongoing analytics support. MetricRise helps you
+              monitor performance, identify emerging risks and discover new opportunities without hiring
+              a full-time data analyst.
+            </p>
+            <p class="retainer-support">
+              An ideal solution for growing businesses that need consistent analytics support without the
+              cost of a full-time analytics department.
+            </p>
+            <div class="actions">
+              <a href="#contact" class="btn btn-light" data-select-service="Monthly Analytics Partner">Discuss a Monthly Partnership</a>
             </div>
           </div>
 
+          <div>
+            <ul class="retainer-list">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Monthly dashboard updates.</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Monthly sales and performance analysis.</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>KPI monitoring.</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Product and category performance tracking.</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Identification of declining performance.</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Profitability monitoring where cost data is available.</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Monthly business insights report.</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Actionable recommendations.</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>One monthly strategy consultation.</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Ongoing analytics support within an agreed scope.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PORTFOLIO CASE STUDY ================= -->
+    <section id="portfolio" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-num">04 · Portfolio Case Study</p>
+          <h2>Selected Work</h2>
+          <p class="section-sub">
+            An end-to-end retail analytics case study demonstrating how MetricRise turns raw transaction
+            exports into clear diagnostics, interactive dashboards and executive recommendations.
+          </p>
+        </div>
+
+        <article class="project-card">
+          <div class="project-top">
+            <div class="project-media">
+              <div class="project-img">
+                <img
+                  src="befa6831-cacb-40d1-9ce5-d4305c065557.png"
+                  alt="SuperStore Analytics interactive dashboard displaying top and bottom 5 products by sales and profit"
+                  loading="lazy"
+                />
+              </div>
+
+              <div class="project-metrics" aria-label="Dataset summary metrics">
+                <div class="metric-chip">
+                  <strong>$2.27M</strong>
+                  <span>Total Revenue</span>
+                </div>
+                <div class="metric-chip">
+                  <strong>$282.0K</strong>
+                  <span>Total Profit</span>
+                </div>
+                <div class="metric-chip">
+                  <strong>12.41%</strong>
+                  <span>Profit Margin</span>
+                </div>
+                <div class="metric-chip">
+                  <strong>5,009</strong>
+                  <span>Orders Analyzed</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <span class="tag tag-label">Portfolio Case Study · Not Paid Client Work</span>
+              <h3>SuperStore Sales &amp; Profitability Analytics</h3>
+
+              <p class="project-subhead">Project Overview</p>
+              <p>
+                A full-cycle business intelligence project built on the Sample Superstore retail dataset.
+                It combines data preparation, Exploratory Data Analysis (EDA), an interactive Streamlit
+                dashboard, a downloadable 2014 PDF findings report and a SQL-validated Gemini assistant.
+              </p>
+
+              <p class="project-subhead">Business Problem</p>
+              <p>
+                High top-line revenue can hide unprofitable products, excessive discounting and sudden
+                single-month order spikes. This analysis answers which categories drive profit, where
+                discounts erode margins and whether large orders distort monthly sales trends.
+              </p>
+
+              <p class="project-subhead">Dataset Description</p>
+              <p>
+                9,999 retail transaction line items across 5,009 unique orders (2014–2017), covering
+                Consumer, Corporate and Home Office customer segments across Technology, Office Supplies
+                and Furniture in four US regions.
+              </p>
+
+              <p class="project-subhead">Technologies Used</p>
+              <div class="tags">
+                <span class="tag">Python</span>
+                <span class="tag">Pandas</span>
+                <span class="tag">NumPy</span>
+                <span class="tag">SQL</span>
+                <span class="tag">DuckDB</span>
+                <span class="tag">Streamlit</span>
+                <span class="tag">Plotly</span>
+                <span class="tag">Matplotlib</span>
+                <span class="tag">SQLGlot</span>
+              </div>
+
+              <div class="actions">
+                <a
+                  href="https://github.com/inshal-qazi/SuperStoreAnalytics"
+                  class="btn btn-primary"
+                  target="_blank"
+                  rel="noopener noreferrer">
+                  View Repository on GitHub
+                </a>
+                <a
+                  href="https://superstoreanalytics-dashboard.streamlit.app/"
+                  class="btn btn-ghost"
+                  target="_blank"
+                  rel="noopener noreferrer">
+                  Try Live Streamlit Dashboard
+                </a>
+              </div>
+
+              <p class="fallback-note">
+                <strong>Dashboard availability note:</strong> Streamlit Community Cloud apps may enter
+                sleep mode or prompt for authentication when inactive. Full dashboard visuals, notebooks
+                and PDF report are available directly in the GitHub repository above.
+              </p>
+            </div>
+          </div>
+
+          <div class="project-details-grid">
+            <div class="detail-box">
+              <h4>Analysis Methodology</h4>
+              <ul>
+                <li>Imputed missing Sales and Profit records using Category &amp; Sub-Category medians, and recovered missing Ship Mode and Postal Code values from matching Order ID, City and State records.</li>
+                <li>Standardized dates and audited duplicates before building KPI, monthly trend, category and product profitability views in DuckDB and Python.</li>
+                <li>Evaluated discount tiers against profit margin and applied Interquartile Range (IQR) outlier checks at the order level rather than deleting anomalies blindly.</li>
+              </ul>
+            </div>
+
+            <div class="detail-box">
+              <h4>Key Findings</h4>
+              <ul>
+                <li><strong>Category margin gap:</strong> Technology (17.38% margin, $144.5K profit) and Office Supplies (17.05%, $120.8K) drive net profit, while Furniture earns just 2.27% ($16.7K on $732.6K sales) due to losses in Tables (-$17.4K) and Bookcases (-$3.4K).</li>
+                <li><strong>Discount threshold:</strong> Orders at or below 20% discount generated $316.6K in profit, whereas transactions above 20% discount resulted in a -$34.6K net loss.</li>
+                <li><strong>2014 order concentration:</strong> September 2014 Technology sales jumped 232.05% ($9,209.66 to $30,580.97), with 7 high-value outlier orders driving ~81.55% of that revenue.</li>
+              </ul>
+            </div>
+
+            <div class="detail-box">
+              <h4>Business Recommendations</h4>
+              <ul>
+                <li>Audit and cap discounts above 20%—particularly on Furniture lines such as Tables and Bookcases—where discounting turns high sales volume into negative profit.</li>
+                <li>Separate one-off bulk/outlier orders from baseline monthly revenue before setting inventory targets or forecasting recurring demand.</li>
+                <li>Focus promotional budgets on high-margin Technology and Office Supplies sub-categories such as Copiers, Phones and Accessories.</li>
+              </ul>
+            </div>
+          </div>
         </article>
       </div>
     </section>
 
-    <section id="about" class="section">
-      <div class="container about">
-
-        <div>
-          <p class="section-num">04 · About</p>
-          <h2>About MetricRise.</h2>
+    <!-- ================= HOW IT WORKS ================= -->
+    <section id="how-it-works" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-num">05 · Process</p>
+          <h2>From Raw Data to Better Business Decisions.</h2>
+          <p class="section-sub">
+            A structured, transparent workflow designed around busy founders and operations teams.
+          </p>
         </div>
 
-        <div>
-          <p>
-            MetricRise is a data analytics company dedicated to helping small
-            businesses make sense of their numbers. We work with sales, product,
-            and operational performance data to uncover what drives profit and
-            what may be holding growth back.
-          </p>
+        <ol class="process-grid">
+          <li class="process-step">
+            <span class="step-num">01</span>
+            <h3>Step 01 — Free Discovery Call</h3>
+            <p>Understand the client's business, challenges, objectives and available data.</p>
+          </li>
 
-          <p>
-            Using Python, Pandas, SQL, Excel, Power BI, Streamlit, and data
-            visualization, we transform messy spreadsheets and raw records into
-            clear, interactive dashboards and reliable reporting.
-          </p>
+          <li class="process-step">
+            <span class="step-num">02</span>
+            <h3>Step 02 — Data Collection &amp; Preparation</h3>
+            <p>Review and prepare the required business data for analysis.</p>
+          </li>
 
-          <p>
-            MetricRise provides practical analytics services built to help small
-            businesses convert data into confident decisions—improving efficiency,
-            strengthening margins, and driving measurable business growth.
-          </p>
+          <li class="process-step">
+            <span class="step-num">03</span>
+            <h3>Step 03 — Analysis &amp; Visualization</h3>
+            <p>Analyze performance, identify trends and develop relevant dashboards.</p>
+          </li>
 
-          <div class="tags">
-            <span class="tag">Excel</span>
-            <span class="tag">Power BI</span>
-            <span class="tag">Python</span>
-            <span class="tag">SQL</span>
-            <span class="tag">Pandas</span>
-            <span class="tag">Data Cleaning</span>
-            <span class="tag">Dashboards</span>
-          </div>
-        </div>
+          <li class="process-step">
+            <span class="step-num">04</span>
+            <h3>Step 04 — Insights &amp; Recommendations</h3>
+            <p>Translate findings into practical business recommendations according to the selected package.</p>
+          </li>
 
+          <li class="process-step">
+            <span class="step-num">05</span>
+            <h3>Step 05 — Delivery &amp; Ongoing Support</h3>
+            <p>Deliver the agreed project files, explain the results where included and discuss optional ongoing analytics support.</p>
+          </li>
+        </ol>
       </div>
     </section>
 
-    <section id="contact" class="section section-alt">
-      <div class="container contact">
-
-        <p class="section-num">05 · Contact</p>
-        <h2>Let's Talk About Your Data.</h2>
-
-        <p class="section-sub">
-          Tell me about your business and your reporting challenges.
-          I'll let you know how I can help.
-        </p>
-
-        <div class="contact-links">
-
-          <a class="contact-item" href="mailto:muhammadinshaloffical@gmail.com">
-            <strong>Email</strong>
-            <span>muhammadinshaloffical@gmail.com</span>
-          </a>
-
-          <a class="contact-item"
-             href="https://www.linkedin.com/in/muhammad-inshal-29b1a6439/"
-             target="_blank"
-             rel="noopener noreferrer">
-            <strong>LinkedIn</strong>
-            <span>linkedin.com/in/muhammad-inshal-29b1a6439/</span>
-          </a>
-
-          <a class="contact-item"
-             href="https://github.com/inshal-qazi"
-             target="_blank"
-             rel="noopener noreferrer">
-            <strong>GitHub</strong>
-            <span>github.com/inshal-qazi</span>
-          </a>
-
-          <a class="contact-item"
-             href="https://www.upwork.com/freelancers/~0114a5f474fa665cca"
-             target="_blank"
-             rel="noopener noreferrer">
-            <strong>Upwork</strong>
-            <span>upwork.com/freelancers/~0114a5f474fa665cca</span>
-          </a>
-
+    <!-- ================= TECHNOLOGIES ================= -->
+    <section id="technologies" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-num">06 · Tools &amp; Stack</p>
+          <h2>Powered by Modern Analytics Technologies.</h2>
+          <p class="section-sub">
+            Practical, widely adopted tools chosen to match your existing data workflows and team comfort.
+          </p>
         </div>
 
-    <a
-  href="https://mail.google.com/mail/?view=cm&fs=1&to=muhammadinshaloffical@gmail.com&su=Business%20Analytics%20Project%20Inquiry"
-  class="btn btn-primary"
-  target="_blank"
-  rel="noopener noreferrer">
-  Email Me About Your Project
-</a>
+        <div class="tech-grid">
+          <div class="tech-item">
+            <span class="tech-icon" aria-hidden="true">PY</span>
+            <div><strong>Python</strong><span>Data workflows &amp; EDA</span></div>
+          </div>
+          <div class="tech-item">
+            <span class="tech-icon" aria-hidden="true">SQL</span>
+            <div><strong>SQL</strong><span>Querying &amp; aggregation</span></div>
+          </div>
+          <div class="tech-item">
+            <span class="tech-icon" aria-hidden="true">PBI</span>
+            <div><strong>Microsoft Power BI</strong><span>Interactive BI dashboards</span></div>
+          </div>
+          <div class="tech-item">
+            <span class="tech-icon" aria-hidden="true">GLS</span>
+            <div><strong>Google Looker Studio</strong><span>Web reporting dashboards</span></div>
+          </div>
+          <div class="tech-item">
+            <span class="tech-icon" aria-hidden="true">XLS</span>
+            <div><strong>Microsoft Excel</strong><span>Spreadsheets &amp; pivot reporting</span></div>
+          </div>
+          <div class="tech-item">
+            <span class="tech-icon" aria-hidden="true">TBL</span>
+            <div><strong>Tableau</strong><span>Visual analytics</span></div>
+          </div>
+          <div class="tech-item">
+            <span class="tech-icon" aria-hidden="true">PD</span>
+            <div><strong>Pandas</strong><span>Data cleaning &amp; prep</span></div>
+          </div>
+          <div class="tech-item">
+            <span class="tech-icon" aria-hidden="true">NP</span>
+            <div><strong>NumPy</strong><span>Numerical computation</span></div>
+          </div>
+          <div class="tech-item">
+            <span class="tech-icon" aria-hidden="true">ST</span>
+            <div><strong>Streamlit</strong><span>Interactive data apps</span></div>
+          </div>
+          <div class="tech-item">
+            <span class="tech-icon" aria-hidden="true">PL</span>
+            <div><strong>Plotly</strong><span>Interactive charting</span></div>
+          </div>
+          <div class="tech-item">
+            <span class="tech-icon" aria-hidden="true">MPL</span>
+            <div><strong>Matplotlib</strong><span>Analytical plotting</span></div>
+          </div>
+          <div class="tech-item">
+            <span class="tech-icon" aria-hidden="true">SNS</span>
+            <div><strong>Seaborn</strong><span>Statistical visualization</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
 
+    <!-- ================= ABOUT ================= -->
+    <section id="about" class="section section-alt">
+      <div class="container about-grid">
+        <aside class="founder-card">
+          <div class="founder-monogram" aria-hidden="true">MI</div>
+          <h3>Muhammad Inshal</h3>
+          <p class="founder-role">Founder &amp; Independent Data Analyst · MetricRise</p>
+
+          <ul class="values-list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Business-focused analytics
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Transparent communication
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Actionable insights
+            </li>
+          </ul>
+
+          <div class="social-row">
+            <a
+              href="https://www.linkedin.com/in/muhammad-inshal-29b1a6439/"
+              class="btn btn-ghost btn-small"
+              target="_blank"
+              rel="noopener noreferrer">
+              LinkedIn Profile
+            </a>
+            <a
+              href="https://github.com/inshal-qazi"
+              class="btn btn-ghost btn-small"
+              target="_blank"
+              rel="noopener noreferrer">
+              GitHub Profile
+            </a>
+          </div>
+        </aside>
+
+        <div class="about-copy">
+          <p class="section-num">07 · About</p>
+          <h2>Meet the Founder Behind MetricRise.</h2>
+          <p>
+            Hi, I'm Muhammad Inshal, founder of MetricRise and an independent data analyst passionate
+            about helping businesses make smarter decisions through data.
+          </p>
+          <p>
+            I believe analytics should go beyond charts and dashboards. Its real value comes from
+            identifying opportunities, understanding business challenges and translating complex
+            information into practical actions.
+          </p>
+          <p>
+            Through MetricRise, my mission is to make professional business analytics accessible to
+            small and growing businesses, helping them better understand their performance and make
+            informed decisions.
+          </p>
+          <div class="actions">
+            <a href="#contact" class="btn btn-primary">Book a Free Consultation</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section id="faq" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-num">08 · FAQ</p>
+          <h2>Frequently Asked Questions</h2>
+          <p class="section-sub">
+            Clear answers about working with MetricRise, data requirements, timelines and pricing.
+          </p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-1" id="faq-btn-1">
+                <span>What types of businesses do you work with?</span>
+                <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+            </h3>
+            <div id="faq-panel-1" class="faq-panel" role="region" aria-labelledby="faq-btn-1" hidden>
+              MetricRise primarily works with e-commerce, retail and small to medium-sized businesses that want to better understand their performance through data.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-2" id="faq-btn-2">
+                <span>What data do I need to provide?</span>
+                <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+            </h3>
+            <div id="faq-panel-2" class="faq-panel" role="region" aria-labelledby="faq-btn-2" hidden>
+              Depending on your project, you may provide Excel files, CSV files, sales reports, Shopify exports, inventory records or other relevant business data.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-3" id="faq-btn-3">
+                <span>Do I need to have clean data?</span>
+                <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+            </h3>
+            <div id="faq-panel-3" class="faq-panel" role="region" aria-labelledby="faq-btn-3" hidden>
+              No. Data cleaning and preparation are included according to the selected service package.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-4" id="faq-btn-4">
+                <span>Can I choose my dashboard technology?</span>
+                <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+            </h3>
+            <div id="faq-panel-4" class="faq-panel" role="region" aria-labelledby="faq-btn-4" hidden>
+              Yes. We can discuss Power BI, Looker Studio, Excel or another suitable visualization tool based on your requirements.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-5" id="faq-btn-5">
+                <span>How long does a project take?</span>
+                <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+            </h3>
+            <div id="faq-panel-5" class="faq-panel" role="region" aria-labelledby="faq-btn-5" hidden>
+              Projects typically take between 3 and 14 business days depending on scope, complexity and data availability.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-6" id="faq-btn-6">
+                <span>Is my business data secure?</span>
+                <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+            </h3>
+            <div id="faq-panel-6" class="faq-panel" role="region" aria-labelledby="faq-btn-6" hidden>
+              Business data is handled confidentially and used solely for the agreed analytics project.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-7" id="faq-btn-7">
+                <span>Do you offer ongoing analytics support?</span>
+                <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+            </h3>
+            <div id="faq-panel-7" class="faq-panel" role="region" aria-labelledby="faq-btn-7" hidden>
+              Yes. Our Monthly Analytics Partner service starts at $250 per month and provides ongoing performance analysis and business insights within an agreed scope.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-8" id="faq-btn-8">
+                <span>Are the listed prices fixed?</span>
+                <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+            </h3>
+            <div id="faq-panel-8" class="faq-panel" role="region" aria-labelledby="faq-btn-8" hidden>
+              The listed prices are indicative. Final pricing depends on project requirements, data complexity and agreed deliverables.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT & LEAD CONVERSION ================= -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-num">09 · Contact</p>
+          <h2>Let's Turn Your Data Into Business Growth.</h2>
+          <p class="section-sub">
+            Tell us about your business and the challenges you're facing.
+            We'll explore how analytics could help you make better decisions.
+          </p>
+        </div>
+
+        <div class="contact-layout">
+          <div class="form-card">
+            <div id="selected-package-banner" class="selected-banner" hidden>
+              Selected service: <strong id="selected-package-name"></strong>
+            </div>
+
+            <div id="form-error-summary" class="form-error-summary" role="alert" aria-live="polite" hidden></div>
+
+            <form id="consultation-form" novalidate>
+              <div class="hp-field" aria-hidden="true">
+                <label for="company-website-hp">Leave this field empty</label>
+                <input type="text" id="company-website-hp" name="company_website" tabindex="-1" autocomplete="off" />
+              </div>
+
+              <div class="form-grid">
+                <div class="field">
+                  <label for="full-name">Full name <span class="req">*</span></label>
+                  <input type="text" id="full-name" name="fullName" autocomplete="name" required placeholder="Jane Smith" aria-describedby="full-name-error" />
+                  <p id="full-name-error" class="field-error" hidden></p>
+                </div>
+
+                <div class="field">
+                  <label for="business-name">Business name <span class="req">*</span></label>
+                  <input type="text" id="business-name" name="businessName" autocomplete="organization" required placeholder="Acme Retail Co." aria-describedby="business-name-error" />
+                  <p id="business-name-error" class="field-error" hidden></p>
+                </div>
+
+                <div class="field">
+                  <label for="business-email">Business email <span class="req">*</span></label>
+                  <input type="email" id="business-email" name="businessEmail" autocomplete="email" required placeholder="you@company.com" aria-describedby="business-email-error" />
+                  <p id="business-email-error" class="field-error" hidden></p>
+                </div>
+
+                <div class="field">
+                  <label for="website-url">Website URL <span class="opt">(optional)</span></label>
+                  <input type="url" id="website-url" name="websiteUrl" autocomplete="url" placeholder="https://yourbusiness.com" aria-describedby="website-url-error" />
+                  <p id="website-url-error" class="field-error" hidden></p>
+                </div>
+
+                <div class="field">
+                  <label for="service">Interested service <span class="req">*</span></label>
+                  <select id="service" name="service" required aria-describedby="service-error">
+                    <option value="">Select a service...</option>
+                    <option value="Interactive Dashboard Creation">Interactive Dashboard Creation</option>
+                    <option value="Business Data Analysis">Business Data Analysis</option>
+                    <option value="Comprehensive Business Performance Analysis">Comprehensive Business Performance Analysis</option>
+                    <option value="Monthly Analytics Partner">Monthly Analytics Partner</option>
+                    <option value="Not sure — I need guidance">Not sure — I need guidance</option>
+                  </select>
+                  <p id="service-error" class="field-error" hidden></p>
+                </div>
+
+                <div class="field">
+                  <label for="budget">Estimated budget <span class="opt">(optional)</span></label>
+                  <select id="budget" name="budget">
+                    <option value="">Select an estimated budget...</option>
+                    <option value="$100–$150">$100–$150</option>
+                    <option value="$150–$250">$150–$250</option>
+                    <option value="$250–$500">$250–$500</option>
+                    <option value="$500+">$500+</option>
+                    <option value="Monthly analytics support">Monthly analytics support</option>
+                    <option value="Not sure yet">Not sure yet</option>
+                  </select>
+                </div>
+
+                <div class="field field-full">
+                  <label for="project-description">Business challenge or project description <span class="req">*</span></label>
+                  <textarea id="project-description" name="description" rows="4" required placeholder="Briefly share your data sources (e.g., Shopify, Excel, CSV), key questions and what decisions you want to improve..." aria-describedby="project-description-error"></textarea>
+                  <p id="project-description-error" class="field-error" hidden></p>
+                </div>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" id="submit-inquiry-btn" class="btn btn-primary btn-full">Request a Free Consultation</button>
+              </div>
+              <p class="form-disclaimer">
+                Submitting prepares your structured consultation inquiry locally and opens your email client
+                addressed to <strong>muhammadinshaloffical@gmail.com</strong> (no server-side form backend is currently attached).
+              </p>
+            </form>
+
+            <!-- Clearly Labeled Email Fallback Panel -->
+            <div id="inquiry-fallback" class="fallback-panel" role="region" aria-label="Email delivery options" hidden>
+              <h3>Your Inquiry Brief Is Ready to Send</h3>
+              <p>
+                Because this site uses direct email delivery without a third-party backend, please send
+                your prepared brief using your preferred email option below (if your mail app did not open automatically):
+              </p>
+              <pre id="fallback-preview" class="fallback-preview"></pre>
+              <div class="fallback-actions">
+                <a id="fallback-gmail-link" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=muhammadinshaloffical@gmail.com&amp;su=Business%20Analytics%20Project%20Inquiry" class="btn btn-primary btn-small" target="_blank" rel="noopener noreferrer">Send via Gmail</a>
+                <a id="fallback-mailto-link" href="mailto:muhammadinshaloffical@gmail.com" class="btn btn-navy btn-small">Open Default Email App</a>
+                <button type="button" id="fallback-copy-btn" class="btn btn-ghost btn-small">Copy Inquiry Details</button>
+              </div>
+              <p id="fallback-copy-status" class="copy-status" aria-live="polite"></p>
+            </div>
+          </div>
+
+          <aside class="contact-sidebar" aria-label="Direct contact channels">
+            <div class="contact-card">
+              <h3>Direct Contact Channels</h3>
+              <p>Prefer to reach out directly? Use email or connect on LinkedIn, GitHub or Upwork.</p>
+            </div>
+
+            <a class="contact-item" href="mailto:muhammadinshaloffical@gmail.com">
+              <strong>Email</strong>
+              <span>muhammadinshaloffical@gmail.com</span>
+            </a>
+
+            <a
+              class="contact-item"
+              href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=muhammadinshaloffical@gmail.com&amp;su=Business%20Analytics%20Project%20Inquiry"
+              target="_blank"
+              rel="noopener noreferrer">
+              <strong>Compose in Gmail</strong>
+              <span>Start a project inquiry directly in Gmail</span>
+            </a>
+
+            <a
+              class="contact-item"
+              href="https://www.linkedin.com/in/muhammad-inshal-29b1a6439/"
+              target="_blank"
+              rel="noopener noreferrer">
+              <strong>LinkedIn</strong>
+              <span>linkedin.com/in/muhammad-inshal-29b1a6439/</span>
+            </a>
+
+            <a
+              class="contact-item"
+              href="https://github.com/inshal-qazi"
+              target="_blank"
+              rel="noopener noreferrer">
+              <strong>GitHub</strong>
+              <span>github.com/inshal-qazi</span>
+            </a>
+
+            <a
+              class="contact-item"
+              href="https://www.upwork.com/freelancers/~0114a5f474fa665cca"
+              target="_blank"
+              rel="noopener noreferrer">
+              <strong>Upwork</strong>
+              <span>upwork.com/freelancers/~0114a5f474fa665cca</span>
+            </a>
+          </aside>
+        </div>
       </div>
     </section>
 
@@ -470,13 +1363,45 @@
 
   <footer class="footer">
     <div class="container">
-      <p>© <span id="year">2026</span> Muhammad Inshal · Data Analyst</p>
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="logo"><span class="logo-wordmark">MetricRise<span class="logo-dot">.</span></span></a>
+          <p class="footer-tagline">Transform Data. Drive Decisions.</p>
+          <p class="footer-privacy">
+            Privacy Notice: This static website does not use advertising trackers or third-party analytics cookies.
+            Consultation form inputs are formatted locally in your browser for email delivery and used solely to respond to your inquiry.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Connect</h3>
+          <ul class="footer-links">
+            <li><a href="https://www.linkedin.com/in/muhammad-inshal-29b1a6439/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="https://github.com/inshal-qazi" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="mailto:muhammadinshaloffical@gmail.com">muhammadinshaloffical@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="year">2026</span> MetricRise · Founded by Muhammad Inshal</p>
+        <p>Business Data Analytics &amp; Dashboard Consultancy</p>
+      </div>
     </div>
   </footer>
 
-  <script>
-    document.getElementById("year").textContent = new Date().getFullYear();
-  </script>
-
+  <script src="script.js" defer></script>
 </body>
 </html>
